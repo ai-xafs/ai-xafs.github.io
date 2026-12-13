@@ -1,0 +1,3 @@
+jaiexafs_icon.png and jautobk_icon.png: original application icons from https://github.com/EunSuk-Jeong/AI-EXAFS, used for the requested website.
+brand.svg and spectroscopy.svg: original website illustrations. Spectroscopy artwork is conceptual; it is not measurement or simulation data.
+xafs-hero.webp: AI-generated concept illustration adapted from the website owner’s supplied reference image. The atomic arrangement and graphs are illustrative, not experimental or computed results.

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>JAI-XAFS &#8212; JAI-XAFS Documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=29da98fa" />
+    <link rel="stylesheet" type="text/css" href="_static/jaixafs.css?v=94753a8c" />
+    <script src="_static/documentation_options.js?v=7f41d439"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <link rel="canonical" href="https://eunsuk-jeong.github.io/AI-EXAFS/index.html" />
+    <link rel="icon" href="_static/brand.svg"/>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Access and installation" href="installation.html" /> 
+  </head><body>
+<a class="skip" href="#main-content">Skip to content</a>
+<div class="masthead"><div class="mast-inner">
+<a class="identity" href="#"><img src="_static/brand.svg" alt=""><div><strong>JAI-XAFS</strong><span>Research software & documentation</span></div></a>
+<a class="repo" href="https://github.com/EunSuk-Jeong/AI-EXAFS">GitHub repository →</a>
+</div></div>
+<nav class="topnav" aria-label="Primary"><div class="top-inner">
+
+<a href="#" aria-current="page">Home</a>
+
+<a href="installation.html">Installation</a>
+
+<a href="jautobk.html">JAUTOBK</a>
+
+<a href="jaiexafs.html">JAI-EXAFS</a>
+
+<a href="examples.html">Examples</a>
+
+<a href="publications.html">Publications</a>
+
+</div></nav>
+
+<div class="workspace">
+<aside class="doc-sidebar" aria-label="Documentation navigation">
+<form role="search" action="search.html" method="get" class="search-form"><label for="site-search">Search documentation</label><div><input id="site-search" name="q" type="search" placeholder="Search…" required><button type="submit" aria-label="Search">↵</button></div></form>
+<div class="release-panel"><span class="eyebrow">Package versions</span><div><span>JAUTOBK</span><b>2.0.4</b></div><div><span>JAI-EXAFS</span><b>2.0.2</b></div><small>Windows 64-bit · Approval required</small></div>
+
+<div class="navgroup"><div class="group-label">Getting started</div><a href="#" aria-current="page">Overview</a><a href="installation.html">Access & installation</a><a href="quickstart.html">Analysis workflow</a></div>
+
+<div class="navgroup"><div class="group-label">Software guides</div><a href="jautobk.html">JAUTOBK</a><a href="jaiexafs.html">JAI-EXAFS</a><a href="theory.html">EXAFS theory</a></div>
+
+<div class="navgroup"><div class="group-label">Research resources</div><a href="examples.html">Examples & videos</a><a href="publications.html">Publications & citation</a></div>
+
+<div class="navgroup"><div class="group-label">Project</div><a href="license.html">License</a><a href="support.html">Contact & support</a><a href="versions.html">Version information</a></div>
+
+</aside>
+<main id="main-content" class="main" role="main"><div class="crumb"><a href="#">Documentation</a> <span>/</span> JAI-XAFS</div>
+<div class="body">
+  <section id="jai-xafs">
+<h1>JAI-XAFS<a class="headerlink" href="#jai-xafs" title="Link to this heading">¶</a></h1>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="kicker">X-ray absorption spectroscopy</div>
+    <h2>From absorption spectra to local structure.</h2>
+    <p>Research software for XAFS data preparation and EXAFS structural analysis, bringing together JAUTOBK and JAI-EXAFS in a connected workflow.</p>
+    <div class="cta-row"><a class="btn" href="installation.html">Request access →</a><a class="btn secondary" href="quickstart.html">Explore the workflow</a></div>
+  </div>
+  <figure class="hero-figure"><img class="hero-art" src="_static/xafs-hero.webp" alt="Conceptual 3D illustration of an incident X-ray beam, a local atomic structure and two EXAFS analysis curves" width="1672" height="941"></figure>
+</section><section id="about-the-software">
+<h2>About the software<a class="headerlink" href="#about-the-software" title="Link to this heading">¶</a></h2>
+<p>JAI-XAFS is the website for the JAUTOBK and JAI-EXAFS research software suite developed by Eun-Suk Jeong. It connects atomic-background removal with EXAFS fitting and local structural analysis.</p>
+<div class="app-grid">
+  <article class="app-card"><div class="app-icon"><img src="_static/jautobk_icon.png" alt="JAUTOBK icon"><div><strong>JAUTOBK</strong><small>Version 2.0.4</small></div></div><p>Prepare EXAFS signals by removing the atomic background from measured absorption spectra.</p><a href="jautobk.html">JAUTOBK guide →</a></article>
+  <article class="app-card"><div class="app-icon"><img src="_static/jaiexafs_icon.png" alt="JAI-EXAFS icon"><div><strong>JAI-EXAFS</strong><small>Version 2.0.2</small></div></div><p>Fit EXAFS signals and investigate the local structure around the absorbing atom.</p><a href="jaiexafs.html">JAI-EXAFS guide →</a></article>
+</div></section>
+<section id="analysis-workflow">
+<h2>Analysis workflow<a class="headerlink" href="#analysis-workflow" title="Link to this heading">¶</a></h2>
+<div class="flowline"><div class="flowstep"><b>01 · XAFS spectra</b><span>Measured absorption data</span></div><div class="flowarrow" aria-hidden="true">→</div><div class="flowstep"><b>02 · JAUTOBK</b><span>Remove atomic background</span></div><div class="flowarrow" aria-hidden="true">→</div><div class="flowstep"><b>03 · JAI-EXAFS</b><span>Fit and interpret local structure</span></div></div><div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The proprietary software requires prior written approval. Eligible non-commercial academic research is free of charge after authorization. See <a class="reference internal" href="license.html"><span class="doc">Software license</span></a> and <a class="reference internal" href="installation.html"><span class="doc">Access and installation</span></a> before using the software.</p>
+</div>
+</section>
+<section id="research-and-demonstration">
+<h2>Research and demonstration<a class="headerlink" href="#research-and-demonstration" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="examples.html"><span class="doc">Examples and videos</span></a> — watch manganese foil and manganese dioxide analysis demonstrations.</p></li>
+<li><p><a class="reference internal" href="publications.html"><span class="doc">Publications and citation</span></a> — research on deep reinforcement learning and EXAFS analysis.</p></li>
+<li><p><a class="reference internal" href="support.html"><span class="doc">Contact and support</span></a> — contact the developer for access, seminars or support.</p></li>
+</ul>
+<div class="toctree-wrapper compound">
+</div>
+</section>
+</section>
+
+</div>
+<div class="pagination"><span></span><a href="installation.html">Access and installation →</a></div>
+</main></div>
+
+<footer class="site-footer"><div><strong>JAI-XAFS</strong><span>© 2026 Eun-Suk Jeong. All rights reserved.</span></div><div><a href="license.html">License</a> · <a href="support.html">Contact</a> · <a href="https://www.sphinx-doc.org/">Sphinx</a></div></footer>
+
+  </body>
+</html>
