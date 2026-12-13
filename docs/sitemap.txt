@@ -1,0 +1,11 @@
+https://ai-xafs.github.io/
+https://ai-xafs.github.io/installation.html
+https://ai-xafs.github.io/quickstart.html
+https://ai-xafs.github.io/jautobk.html
+https://ai-xafs.github.io/jaiexafs.html
+https://ai-xafs.github.io/theory.html
+https://ai-xafs.github.io/examples.html
+https://ai-xafs.github.io/publications.html
+https://ai-xafs.github.io/versions.html
+https://ai-xafs.github.io/license.html
+https://ai-xafs.github.io/support.html
