@@ -18,3 +18,21 @@ div.body{max-width:1040px;padding:0;margin:0} .doc-sidebar{min-width:0}
 .hero-figure figcaption{padding:7px 12px;background:#18354c;color:#c5d9e5;font-size:11px;text-align:right;line-height:1.4}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-figure{margin:5px 16px 16px}.hero-copy{padding:24px 22px 14px}}
 @media(max-width:620px){.hero-copy{padding:21px 18px 14px}.hero-figure{margin:0 12px 12px}.hero-figure figcaption{text-align:center;font-size:10px}}
+
+/* Keep the header logo white on all pages */
+.masthead a.identity,
+.masthead a.identity:link,
+.masthead a.identity:visited,
+.masthead a.identity:hover,
+.masthead a.identity:active {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.masthead a.identity strong {
+    color: #ffffff;
+}
+
+.masthead a.identity span {
+    color: #d5e6f0;
+}
