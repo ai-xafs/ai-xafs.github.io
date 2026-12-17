@@ -31,6 +31,31 @@
       }
       .masthead a.identity strong { color: #ffffff; }
       .masthead a.identity span { color: #c2d8e5; }
+      /* Video cards: three columns on wide screens; centered video titles. */
+      #examples-and-videos .video-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      #examples-and-videos .video-card {
+        min-width: 0;
+        padding: 14px;
+      }
+      #examples-and-videos .video-card h3 {
+        text-align: center;
+        font-size: 17px;
+        line-height: 1.45;
+        margin: 12px 0 2px;
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 1100px) {
+        #examples-and-videos .video-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 620px) {
+        #examples-and-videos .video-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
     </style>
   </head><body>
 <a class="skip" href="#main-content">Skip to content</a>
