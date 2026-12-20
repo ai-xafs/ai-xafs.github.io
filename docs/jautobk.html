@@ -110,6 +110,47 @@
         margin: 0 auto; object-fit: contain;
       }
       html.figure-lightbox-open { overflow: hidden; }
+
+      /* Standalone summary of the atomic background (PDF slide 3). */
+      #atomic-background-summary .background-summary {
+        margin: 20px 0 28px;
+        padding: 6px 22px;
+        border: 1px solid var(--line, #dbe4eb);
+        border-radius: 8px;
+        background: #f8fafb;
+      }
+      #atomic-background-summary .summary-group {
+        padding: 16px 0;
+      }
+      #atomic-background-summary .summary-group + .summary-group {
+        border-top: 1px solid var(--line, #dbe4eb);
+      }
+      #atomic-background-summary .summary-group h3 {
+        margin: 0 0 8px;
+        font-size: 17px;
+        line-height: 1.45;
+      }
+      #atomic-background-summary .summary-definition h3 { color: #245d8c; }
+      #atomic-background-summary .summary-problem h3 { color: #a0443d; }
+      #atomic-background-summary .summary-extraction h3 { color: #08756c; }
+      #atomic-background-summary .summary-group p {
+        margin: 0;
+      }
+      #atomic-background-summary .summary-group ol {
+        margin: 0;
+        padding-left: 27px;
+      }
+      #atomic-background-summary .summary-group li {
+        margin: 6px 0;
+        padding-left: 3px;
+      }
+      #atomic-background-summary .summary-group li::marker {
+        content: "(" counter(list-item) ") ";
+        font-weight: 600;
+      }
+      @media (max-width: 620px) {
+        #atomic-background-summary .background-summary { padding: 4px 14px; }
+      }
     </style>
   </head><body>
 <a class="skip" href="#main-content">Skip to content</a>
@@ -155,7 +196,7 @@
 </h1>
 <section id="atomic-background-removal">
 <h2>Atomic background removal<a class="headerlink" href="#atomic-background-removal" title="Link to this heading">¶</a></h2>
-<p>JAUTOBK is the background-removal application in the suite. Its role is to separate the oscillatory EXAFS contribution from the measured absorption spectrum. The developer’s demonstrations illustrate background removal followed by fitting in JAI-EXAFS.</p>
+<p>JAUTOBK is an EXAFS data reduction software application designed to extract EXAFS signals from measured X-ray absorption spectra. It employs a wavelet transform (WT)-guided atomic background removal method to improve the robustness and reproducibility of EXAFS data reduction. JAUTOBK provides both automatic and manual background removal, as well as normalization, Fourier transform, and wavelet transform capabilities. The extracted EXAFS data can be used for quantitative structural analysis with JAI-EXAFS.</p>
 </section>
 <section id="jautobk-quick-guide">
 <h2>Quick Guide for JAUTOBK<a class="headerlink" href="#jautobk-quick-guide" title="Link to this heading">¶</a></h2>
@@ -202,6 +243,31 @@
 <p>Here, <i>μ</i><sub>0</sub>(<i>E</i>) represents the absorption of the central atom in the electronic environment of the solid in the absence of photoelectron scattering by neighboring atoms, and Δ<i>μ</i><sub>0</sub>(<i>E</i><sub>0</sub>) is the absorption edge step, defined as the difference between the extrapolated pre-edge and post-edge lines at <i>E</i><sub>0</sub>, as shown in Fig. 2.</p>
 <p>In general, it is not possible to measure <i>μ</i><sub>0</sub>(<i>E</i>) directly. Instead, several methods have been developed to estimate the atomic background function, <i>μ</i><sub>0</sub>(<i>E</i>).</p>
 <p>In conventional EXAFS data reduction, a smooth function, such as a spline function, is used to approximate the atomic background. After background subtraction and normalization, <i>χ</i>(<i>E</i>) is converted into <i>χ</i>(<i>k</i>), where k is the photoelectron wave number. JAUTOBK provides both automatic and manual atomic background removal for the extraction of <i>χ</i>(<i>k</i>).</p>
+</section>
+
+<section id="atomic-background-summary">
+<h2>Atomic Background<a class="headerlink" href="#atomic-background-summary" title="Link to this heading">¶</a></h2>
+<div class="background-summary">
+  <div class="summary-group summary-definition">
+    <h3>Definition of Atomic Background</h3>
+    <p>The absorption cross section of the central (absorbing) atom in the electronic environment of the solid, in the absence of photoelectron scattering by neighboring atoms.</p>
+  </div>
+  <div class="summary-group summary-problem">
+    <h3>EXAFS Problem</h3>
+    <ol>
+      <li>The atomic background cannot generally be measured directly because absorbing atoms in a crystal are surrounded by neighboring atoms.</li>
+      <li>It is defined as the part of the measured absorption spectrum that does not contain structural information associated with neighboring atoms.</li>
+    </ol>
+  </div>
+  <div class="summary-group summary-extraction">
+    <h3>Extracting Atomic Background from Measured Absorption (AUTOBK in IFEFFIT)</h3>
+    <ol>
+      <li>The atomic background is represented by a smooth function using a polynomial spline.</li>
+      <li>The spline function is adjusted to approximate the measured absorption data.</li>
+      <li>The low-<i>R</i> components of <i>χ</i>(<i>R</i>), the Fourier transform of <i>χ</i>(<i>k</i>), are used to estimate the atomic background.</li>
+    </ol>
+  </div>
+</div>
 </section>
 
 <section id="atomic-background-removal-using-autobk">
