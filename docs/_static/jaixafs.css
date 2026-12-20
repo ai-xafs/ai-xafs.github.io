@@ -44,3 +44,9 @@ a.btn:not(.secondary):hover,
 a.btn:not(.secondary):active {
     color: #ffffff;
 }
+.identity img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
