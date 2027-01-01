@@ -31,6 +31,36 @@
       }
       .masthead a.identity strong { color: #ffffff; }
       .masthead a.identity span { color: #c2d8e5; }
+
+      /* Keep citation and DOI together, with consistent spacing between papers. */
+      #publications-and-citation .publication-entry {
+        margin: 10px 0 20px;
+      }
+      #publications-and-citation .publication-entry p {
+        margin: 0;
+      }
+      #publications-and-citation .publication-entry a.reference {
+        overflow-wrap: anywhere;
+      }
+      #related-research .publication-entry + .publication-entry {
+        margin-top: 22px;
+      }
+      /* Remove excess bottom space on this page only. */
+      #related-research .publication-entry:last-child {
+        margin-bottom: 0;
+      }
+      .workspace { min-height: 0; }
+      #main-content { padding-bottom: 22px; }
+      #main-content .pagination { margin-top: 20px; padding-top: 12px; }
+      @media (min-width: 621px) {
+        /* The sidebar must not force the footer far below the short article.
+           Keep every navigation link accessible by scrolling the sidebar. */
+        .workspace > .doc-sidebar {
+          contain: size;
+          min-height: 0;
+          overflow-y: auto;
+        }
+      }
     </style>
   </head><body>
 <a class="skip" href="#main-content">Skip to content</a>
@@ -77,8 +107,9 @@
 <section id="required-citation">
 <h2>Required citation<a class="headerlink" href="#required-citation" title="Link to this heading">¶</a></h2>
 <p>For scientific outputs covered by the software license, cite:</p>
-<p>E.-S. Jeong, I.-H. Hwang, S.-W. Han, “Quantitative analysis of EXAFS data sets using deep reinforcement learning,” <em>Scientific Reports</em> <strong>15</strong>, 17417 (2025).</p>
-<p><a class="reference external" href="https://doi.org/10.1038/s41598-025-94376-5">DOI: 10.1038/s41598-025-94376-5</a></p>
+<div class="publication-entry">
+  <p>E.-S. Jeong, I.-H. Hwang, S.-W. Han, “Quantitative analysis of EXAFS data sets using deep reinforcement learning,” <em>Scientific Reports</em> <strong>15</strong>, 17417 (2025). <a class="reference external" href="https://doi.org/10.1038/s41598-025-94376-5">DOI: 10.1038/s41598-025-94376-5</a></p>
+</div>
 <p>Suggested software acknowledgment:</p>
 <blockquote>
 <div><p>XAFS data analysis was performed using JAI-EXAFS software.</p>
@@ -87,8 +118,14 @@
 </section>
 <section id="related-research">
 <h2>Related research<a class="headerlink" href="#related-research" title="Link to this heading">¶</a></h2>
-<p>E.-S. Jeong and S.-W. Han, “Can artificial intelligence techniques replace human labor in EXAFS data analysis?” <em>Current Applied Physics</em> <strong>84</strong>, 1–11 (2026).</p>
-<p><a class="reference external" href="https://doi.org/10.1016/j.cap.2025.11.015">DOI: 10.1016/j.cap.2025.11.015</a></p>
+<div class="publication-entry">
+  <p>E.-S. Jeong and S.-W. Han, “Can artificial intelligence techniques replace human labor in EXAFS data analysis?” <em>Current Applied Physics</em> <strong>84</strong>, 1–11 (2026). <a class="reference external" href="https://doi.org/10.1016/j.cap.2025.11.015">DOI: 10.1016/j.cap.2025.11.015</a></p>
+</div>
+
+<div class="publication-entry">
+  <p>E.-S. Jeong and S.-W. Han, “Automation of EXAFS data analysis using deep reinforcement learning,” <em>New Physics: Sae Mulli</em> <strong>76</strong>, 102–112 (2026). <a class="reference external" href="https://doi.org/10.3938/NPSM.76.102">DOI: 10.3938/NPSM.76.102</a></p>
+</div>
+
 </section>
 </section>
 
