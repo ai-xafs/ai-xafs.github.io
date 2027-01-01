@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Sample Preparation and XAFS Measurements &#8212; JAI-XAFS Documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=29da98fa" />
+    <link rel="stylesheet" type="text/css" href="_static/jaixafs.css?v=94753a8c" />
+    <script src="_static/documentation_options.js?v=7f41d439"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <link rel="canonical" href="https://ai-xafs.github.io/preparation.html" />
+    <link rel="icon" href="_static/brand.svg"/>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Publications and citation" href="publications.html" />
+    <link rel="prev" title="Database" href="database.html" /> 
+      <style>
+      /* Keep the header identity readable even after following the Home link. */
+      .masthead a.identity,
+      .masthead a.identity:link,
+      .masthead a.identity:visited,
+      .masthead a.identity:hover,
+      .masthead a.identity:active,
+      .masthead a.identity:focus {
+        color: #ffffff;
+        text-decoration: none;
+      }
+      .masthead a.identity strong { color: #ffffff; }
+      .masthead a.identity span { color: #c2d8e5; }
+    </style>
+  <meta name="description" content="Practical guidance on XAFS specimen uniformity, sample preparation, absorption edge steps, and XANES and EXAFS scan step sizes.">
+<style>
+      .body .scientific-figure { margin: 20px auto 26px; text-align: center; }
+      .body .scientific-figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+      .body .scientific-figure figcaption { margin: 9px auto 0; max-width: 94%; color: var(--muted); font-size: 13px; line-height: 1.6; }
+      .body .scientific-figure a { display: block; }
+      .body .formula { margin: 16px 0; padding: 9px 0; text-align: center; overflow-x: auto; font-size: 1.13em; }
+      .body .formula math { font-family: "Cambria Math", "STIX Two Math", math; }
+      .body .figure-note { font-size: 13px; color: var(--muted); }
+      /* Click-to-enlarge scientific figures (no file download). */
+      .body .scientific-figure .figure-zoom {
+        display: block; width: 100%; margin: 0; padding: 0; border: 0;
+        background: transparent; color: inherit; font: inherit; cursor: zoom-in;
+      }
+      .body .scientific-figure .figure-zoom:focus-visible {
+        outline: 2px solid #168b9a; outline-offset: 4px;
+      }
+      #figure-lightbox {
+        position: fixed; inset: 0; margin: auto; padding: 0; border: 0;
+        width: max-content; max-width: 96vw; max-height: 94vh;
+        background: transparent; color: #fff; overflow: visible;
+      }
+      #figure-lightbox::backdrop { background: rgba(9, 20, 31, .88); }
+      #figure-lightbox .lightbox-toolbar {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 1rem; margin-bottom: 8px; color: #fff; font: inherit;
+      }
+      #figure-lightbox .lightbox-close {
+        display: grid; place-items: center; width: 40px; height: 40px;
+        padding: 0; border: 1px solid rgba(255,255,255,.6); border-radius: 6px;
+        background: #17364a; color: #fff; font: 28px/1 sans-serif; cursor: pointer;
+      }
+      #figure-lightbox .lightbox-close:focus-visible {
+        outline: 2px solid #fff; outline-offset: 3px;
+      }
+      #figure-lightbox .lightbox-image {
+        display: block; width: auto; height: auto;
+        max-width: 94vw; max-height: calc(92vh - 48px);
+        margin: 0 auto; object-fit: contain;
+      }
+      html.figure-lightbox-open { overflow: hidden; }
+    
+#preparation .prep-numbered { padding-left: 28px; }
+#preparation .prep-numbered li::marker { content: "(" counter(list-item) ") "; }
+#preparation .prep-numbered li { margin: 8px 0; padding-left: 2px; }
+#preparation .prep-numbered li p { margin: 7px 0; }
+#preparation .prep-caution { color: var(--muted); }
+#preparation .prep-solution { margin-left: 12px; }
+#preparation h4 { color: var(--navy); font-size: 16px; margin: 20px 0 8px; }
+</style>
+</head><body>
+<a class="skip" href="#main-content">Skip to content</a>
+<div class="masthead"><div class="mast-inner">
+<a class="identity" href="index.html"><img src="_static/brand.svg" alt=""><div><strong>JAI-XAFS</strong><span>X-ray Absorption Fine Structure | AI-Assisted Analysis</span></div></a>
+</div></div>
+<nav class="topnav" aria-label="Primary"><div class="top-inner">
+
+<a href="index.html">Home</a>
+
+<a href="installation.html">Installation</a>
+
+<a href="jautobk.html">JAUTOBK</a>
+
+<a href="jaiexafs.html">JAI-EXAFS</a>
+
+<a href="examples.html">Examples</a>
+<a href="database.html">Database</a>
+
+<a href="#" aria-current="page">Preparation</a>
+
+<a href="publications.html">Publications</a>
+
+</div></nav>
+
+<div class="workspace">
+<aside class="doc-sidebar" aria-label="Documentation navigation">
+<form role="search" action="search.html" method="get" class="search-form"><label for="site-search">Search documentation</label><div><input id="site-search" name="q" type="search" placeholder="Search…" required><button type="submit" aria-label="Search">↵</button></div></form>
+<div class="release-panel"><span class="eyebrow">Package versions</span><div><span>JAUTOBK</span><b>2.0.4</b></div><div><span>JAI-EXAFS</span><b>2.0.2</b></div><small>Windows 64-bit · Approval required</small></div>
+
+<div class="navgroup"><div class="group-label">Getting started</div><a href="index.html">Overview</a><a href="installation.html">Access & installation</a><a href="quickstart.html">Analysis workflow</a></div>
+
+<div class="navgroup"><div class="group-label">Software guides</div><a href="jautobk.html">JAUTOBK</a><a href="jaiexafs.html">JAI-EXAFS</a><a href="theory.html">EXAFS theory</a></div>
+
+<div class="navgroup"><div class="group-label">Research resources</div><a href="examples.html">Examples & videos</a><a href="database.html">Database</a><a href="#" aria-current="page">Preparation</a><a href="publications.html">Publications & citation</a></div>
+
+<div class="navgroup"><div class="group-label">Project</div><a href="license.html">License</a><a href="support.html">Contact & support</a><a href="versions.html">Version information</a></div>
+
+</aside>
+<main id="main-content" class="main" role="main"><div class="crumb"><a href="index.html">JAI-XAFS</a> <span>/</span> Preparation</div>
+<div class="body">
+<section id="preparation">
+<h1 id="sample-preparation-and-xafs-measurements">Sample Preparation and XAFS Measurements<a class="headerlink" href="#sample-preparation-and-xafs-measurements" title="Link to this heading">¶</a></h1>
+<section id="optimal-specimens">
+<h2 id="why-is-it-important-to-prepare-optimal-specimens">Why Is It Important to Prepare Optimal Specimens?<a class="headerlink" href="#why-is-it-important-to-prepare-optimal-specimens" title="Link to this heading">¶</a></h2>
+<figure class="scientific-figure" id="figure-1" style="max-width:960px">
+  <button class="figure-zoom" type="button" aria-haspopup="dialog" aria-label="Enlarge Figure 1" title="Click to enlarge" data-figure-title="Figure 1">
+    <img src="_images/preparation-figure-1.png" alt="Specimen uniformity: panels (a)–(c) compare absorbing atom distribution and thickness; panel (e) shows the Cu K-edge of CuI and the absorption edge step." width="2842" height="1715" loading="lazy">
+  </button>
+  <figcaption><strong>Figure 1.</strong> Uniform thickness and a homogeneous distribution of the absorbing atoms.</figcaption>
+</figure>
+<p>One of the most important steps in XAFS measurements is to prepare a specimen with uniform thickness and a homogeneous distribution of the absorbing atoms.</p>
+<p>According to the Beer–Lambert law, as illustrated in <a href="#figure-1">Fig. 1(e)</a>, <i>μ</i>(<i>E</i>)<i>t</i> is given by the natural logarithm of the ratio of the incident X-ray intensity (<i>I</i><sub>0</sub>) to the transmitted X-ray intensity (<i>I</i><sub>t</sub>):</p>
+<div class="formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="mu of E times t equals the natural logarithm of I zero over I t"><mi>μ</mi><mo stretchy="false">(</mo><mi>E</mi><mo stretchy="false">)</mo><mi>t</mi><mo>=</mo><mi mathvariant="normal">ln</mi><mo>(</mo><mfrac><msub><mi>I</mi><mn>0</mn></msub><msub><mi>I</mi><mi>t</mi></msub></mfrac><mo>)</mo></math></div>
+<p>For reliable XAFS measurements, the X-ray transmission ratio should be uniform across the illuminated area of the specimen. Both an inhomogeneous distribution of the absorbing atoms and a non-uniform specimen thickness result in spatial variations in X-ray transmission, as shown in <a href="#figure-1">Figs. 1(a) and 1(b)</a>, respectively.</p>
+<p>If these factors are not properly considered during XAFS measurements, systematic errors may be introduced into the measured data, even if the spectrum exhibits typical XAFS features, such as those shown in <a href="#figure-1">Fig. 1(e)</a>.</p>
+<p>Therefore, it is essential to prepare a specimen with uniform thickness and a homogeneous distribution of the absorbing atoms, as illustrated in <a href="#figure-1">Fig. 1(c)</a>.</p>
+<p>After preparing a specimen, the absorption edge step (Δμ<sub>0</sub><i>t</i>), as illustrated by the red arrow in <a href="#figure-1">Fig. 1(e)</a>, should be examined to minimize thickness-related distortions and obtain a sufficient signal-to-noise ratio.</p>
+<p>The recommended absorption edge step is:</p>
+<div class="formula"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="0.2 less than or equal to delta mu zero times t less than or equal to 1.0"><mn>0.2</mn><mo>≤</mo><mi>Δ</mi><msub><mi>μ</mi><mn>0</mn></msub><mi>t</mi><mo>≤</mo><mn>1.0</mn></math></div>
+<h3 id="edge-step-above-one">If Δμ<sub>0</sub><i>t</i> &gt; 1.0:<a class="headerlink" href="#edge-step-above-one" title="Link to this heading">¶</a></h3>
+<p>Excessive absorption may lead to thickness effects, resulting in distortion of the XAFS spectrum and suppression of the EXAFS oscillation amplitudes.</p>
+<p class="prep-solution">→ Decrease the specimen thickness if excessive absorption occurs.</p>
+<h3 id="edge-step-below-point-two">If Δμ<sub>0</sub><i>t</i> &lt; 0.2:<a class="headerlink" href="#edge-step-below-point-two" title="Link to this heading">¶</a></h3>
+<p>An insufficient edge step may result in a low signal-to-noise ratio in the XAFS spectrum.</p>
+<p>Possible causes and solutions:</p>
+<ol class="prep-numbered">
+<li>Low absorber concentration or insufficient specimen thickness<p class="prep-solution">→ Increase the specimen thickness while maintaining sufficient X-ray transmission.</p></li>
+<li>Excessive specimen thickness resulting in a suppressed apparent edge step<p class="prep-solution">→ Decrease the specimen thickness.</p></li>
+</ol>
+<p>Even when the absorption edge step is within the recommended range, excessive total absorption, non-uniform specimen thickness, or an inhomogeneous distribution of the absorbing atoms may introduce systematic errors into the measured XAFS spectrum.</p>
+<p>In particular, thickness-related distortions may reduce the amplitudes of the EXAFS oscillations, potentially leading to an underestimation of coordination numbers in subsequent quantitative EXAFS analysis. Therefore, uniform specimen thickness, a homogeneous distribution of the absorbing atoms, an appropriate absorption edge step, and sufficient X-ray transmission are essential for obtaining reliable XAFS data.</p>
+</section>
+<section id="how-to-prepare-specimens">
+<h2 id="sample-preparation">How to Prepare Specimens<a class="headerlink" href="#sample-preparation" title="Link to this heading">¶</a></h2>
+<figure class="scientific-figure" id="figure-2" style="max-width:1040px">
+  <button class="figure-zoom" type="button" aria-haspopup="dialog" aria-label="Enlarge Figure 2" title="Click to enlarge" data-figure-title="Figure 2">
+    <img src="_images/preparation-figure-2.png" alt="Illustrated sample preparation procedure: materials, grinding, sieving, dispersing powder on tape, folding the sample, checking uniformity, and stacking pieces for measurement." width="3304" height="1673" loading="lazy">
+  </button>
+  <figcaption><strong>Figure 2.</strong> Sample preparation for transmission-mode XAFS measurements.</figcaption>
+</figure>
+<p><strong>Key point:</strong> Preparing a sample with uniform thickness and a homogeneous distribution of the absorbing element.</p>
+<h3 id="preparation-materials">Preparation<a class="headerlink" href="#preparation-materials" title="Link to this heading">¶</a></h3>
+<p>25 μm mesh sieve, brush, Scotch Magic Tape, glass slides, mortar and pestle.</p>
+<h3 id="mixing-and-grinding">1. Mixing and Grinding<a class="headerlink" href="#mixing-and-grinding" title="Link to this heading">¶</a></h3>
+<p>Place the sample in a mortar and grind it into fine particles using a pestle.</p>
+<p>(If the sample already consists of fine particles and its constituent elements are uniformly distributed, this step can be skipped.)</p>
+<h3 id="sieving">2. Sieving through a 25 μm Mesh<a class="headerlink" href="#sieving" title="Link to this heading">¶</a></h3>
+<p>Collect the fine particles that pass through the 25 μm mesh.</p>
+<h3 id="disperse-the-sample">3. Uniformly Disperse the Sample on the Tape<a class="headerlink" href="#disperse-the-sample" title="Link to this heading">¶</a></h3>
+<ol class="prep-numbered">
+<li>Place a glass slide on a flat surface.</li>
+<li>Place a strip of Scotch tape on the glass slide with its adhesive side facing upward to form the base tape. The non-adhesive side should face the glass slide.
+<p class="prep-caution">(Caution: The tape should be long enough to form a flat surface, and both ends should be secured with additional tape.)</p></li>
+<li>Cover approximately 1 mm along both edges of the base tape with two glass slides to keep these areas free of powder and retain their adhesiveness, as shown in <a href="#figure-2">Fig. 2, Step 3(3)</a>.</li>
+<li>Gently pick up the sieved fine powder with the tip of a brush and spread it smoothly over the adhesive surface of the tape.
+<p>Continue brushing until the powder is uniformly distributed over the adhesive surface.</p>
+<p class="prep-caution">(Caution: Brush gently several times. Avoid localized accumulations of powder.)</p></li>
+<li>Remove any remaining or excess powder, as shown in <a href="#figure-2">Fig. 2, Step 3(5)</a>.</li>
+</ol>
+<h3 id="complete-the-xafs-sample">4. Complete the XAFS Sample<a class="headerlink" href="#complete-the-xafs-sample" title="Link to this heading">¶</a></h3>
+<ol class="prep-numbered">
+<li>Remove the two protective glass slides and carefully fold the Scotch tape in half with the adhesive sides facing each other.</li>
+<li>Press the adhesive edges and seal the sample by applying tape to both ends.</li>
+<li>Hold the specimen up to the light to check the uniformity of the powder distribution.</li>
+</ol>
+<h3 id="xafs-measurement">5. XAFS Measurement<a class="headerlink" href="#xafs-measurement" title="Link to this heading">¶</a></h3>
+<ul>
+<li>Cut the specimen into pieces large enough to completely cover the X-ray beam.</li>
+<li>Stack multiple pieces to obtain an appropriate absorption edge step (0.2 ≤ Δμ<sub>0</sub><i>t</i> ≤ 1.0).</li>
+</ul>
+</section>
+<section id="scan-steps">
+<h2 id="xafs-measurement-scan-steps">XAFS Measurement Scan Steps<a class="headerlink" href="#xafs-measurement-scan-steps" title="Link to this heading">¶</a></h2>
+<figure class="scientific-figure" id="table-1" style="max-width:560px">
+  <button class="figure-zoom" type="button" aria-haspopup="dialog" aria-label="Enlarge Table 1" title="Click to enlarge" data-figure-title="Table 1">
+    <img src="_images/preparation-table-1.png" alt="Recommended scan regions and step sizes: −200 to −30 eV, 10 eV; −30 to −10 eV, 2 eV; −10 to 40 eV, 0.4 eV; k = 3.2 to 8 Å⁻¹, 0.05 Å⁻¹; 8 to 13 Å⁻¹, 0.075 Å⁻¹; 13 to 15 Å⁻¹, 0.05 Å⁻¹. The energy boundaries above 40 eV are 243.8, 643.9 and 857.2 eV." width="1590" height="1215" loading="lazy">
+  </button>
+  <figcaption><strong>Table 1.</strong> XAFS measurement scan steps.</figcaption>
+</figure>
+<p>The scan step sizes used in XAFS measurements affect both the total measurement time and the number of data points collected. They should be chosen to minimize the measurement time while providing enough data points for reliable XAFS analysis.</p>
+<p>As shown in <a href="#table-1">Table 1</a>, the measurement range is divided into several regions according to the characteristics of the XAFS spectrum. All energy values in Table 1 are relative to the absorption edge energy (<i>E</i><sub>0</sub>).</p>
+<p>The pre-edge region from −200 to −30 eV is used to determine the pre-edge line for background subtraction and normalization. Because the absorption coefficient generally varies smoothly in this region, a relatively large energy step size of 10 eV is recommended.</p>
+<p>From −30 to −10 eV, where the energy approaches the absorption edge, a smaller step size of 2 eV is recommended.</p>
+<p>The range from −10 to +40 eV may be used for XANES analysis. In this region, a small step size of 0.4 eV is recommended to resolve detailed spectral features near the absorption edge.</p>
+<p>The region above +40 eV (<i>k</i> ≈ 3.2 Å<sup>−1</sup>) is primarily used for EXAFS analysis. Here, measurements are performed with constant step sizes within each <i>k</i>-space interval rather than in energy space. We recommend <i>k</i>-step sizes of 0.05 Å<sup>−1</sup> from 3.2 to 8 Å<sup>−1</sup>, 0.075 Å<sup>−1</sup> from 8 to 13 Å<sup>−1</sup>, and 0.05 Å<sup>−1</sup> from 13 to 15 Å<sup>−1</sup>.</p>
+<p>The scan step sizes and the maximum measurement range can be adjusted according to the purpose of the experiment, the characteristics of the specimen, and the required data quality.</p>
+<h3 id="important-notes">Important Notes<a class="headerlink" href="#important-notes" title="Link to this heading">¶</a></h3>
+<h4 id="xanes-step-size">1. Energy step size in the XANES region</h4>
+<p>The appropriate energy step size in the XANES region depends on the absorbing element and its absorption edge, so it should be determined before the measurement. The intrinsic core-hole lifetime broadening and the energy resolution of the beamline monochromator should also be considered.</p>
+<h4 id="exafs-measurement-range">2. Measurement range in the EXAFS region</h4>
+<p>The amplitude of EXAFS oscillations generally decreases with increasing <i>k</i>, resulting in a lower signal-to-noise ratio in the high-<i>k</i> region. Depending on the purpose of the experiment and the quality of the data, a <i>k</i>-range of 2.5–10.5 Å<sup>−1</sup> may be sufficient for basic EXAFS analysis. Therefore, if the measurement time is limited, the upper energy limit may be lowered, provided that the <i>k</i>-range remains sufficient for the intended analysis.</p>
+<h3 id="additional-considerations">Additional Considerations<a class="headerlink" href="#additional-considerations" title="Link to this heading">¶</a></h3>
+<p>To improve the signal-to-noise ratio in the high-<i>k</i> region, the acquisition time per data point may be increased. A wider usable <i>k</i>-range improves the spatial resolution of Fourier-transformed EXAFS spectra and increases the number of independent data points available for quantitative structural analysis. Therefore, whenever measurement time and data quality permit, it is preferable to collect EXAFS data over a sufficiently wide <i>k</i>-range.</p>
+</section>
+</section>
+</div>
+<div class="pagination"><a href="database.html">← Database</a><span></span><a href="publications.html">Publications and citation →</a></div>
+</main></div>
+
+<footer class="site-footer"><div><strong>JAI-XAFS</strong><span>© 2026 Eun-Suk Jeong. All rights reserved.</span></div><div><a href="license.html">License</a> · <a href="support.html">Contact</a> · <a href="https://www.sphinx-doc.org/">Sphinx</a></div></footer>
+
+  <dialog id="figure-lightbox" aria-labelledby="figure-lightbox-title">
+  <div class="lightbox-toolbar">
+    <strong id="figure-lightbox-title"></strong>
+    <button class="lightbox-close" type="button" aria-label="Close enlarged figure" autofocus>×</button>
+  </div>
+  <img class="lightbox-image" alt="">
+</dialog>
+<script>
+(function () {
+  const dialog = document.getElementById('figure-lightbox');
+  const expanded = dialog.querySelector('.lightbox-image');
+  const title = document.getElementById('figure-lightbox-title');
+  const closeButton = dialog.querySelector('.lightbox-close');
+  let trigger = null;
+  document.querySelectorAll('.scientific-figure .figure-zoom').forEach(function (button) {
+    button.addEventListener('click', function () {
+      const image = button.querySelector('img');
+      trigger = button;
+      expanded.src = image.currentSrc || image.src;
+      expanded.alt = image.alt;
+      title.textContent = button.dataset.figureTitle;
+      dialog.showModal();
+      document.documentElement.classList.add('figure-lightbox-open');
+    });
+  });
+  closeButton.addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (event) {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right ||
+          event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    }
+  });
+  dialog.addEventListener('close', function () {
+    document.documentElement.classList.remove('figure-lightbox-open');
+    expanded.removeAttribute('src');
+    if (trigger) trigger.focus({preventScroll: true});
+    trigger = null;
+  });
+})();
+</script>
+</body>
+</html>
